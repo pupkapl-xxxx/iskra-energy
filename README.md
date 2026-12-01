@@ -36,7 +36,13 @@ This repository documents that work. It contains selected project evidence and a
 
 | Foot Slider in use | Ring Slider product card | Tail Slider product card |
 | --- | --- | --- |
-| ![Foot Slider used by a motorcycle rider](assets/foot-slider.jpg) | ![Finished Ring Slider product card](assets/ring-slider.png) | ![Finished Tail Slider product card](assets/tail-slider.png) |
+| ![Foot Slider used by a motorcycle rider](https://static.metricool.com/planner/202612/6397645-file-5128554650804387636.jpeg) | ![Finished Ring Slider product card](https://static.metricool.com/planner/202612/6397645-file-14778676693224023595.png) | ![Finished Tail Slider product card](https://static.metricool.com/planner/202612/6397645-file-13433564068685343555.png) |
+
+### Video archive
+
+- [Early manual manufacturing](https://static.metricool.com/planner/202612/6397645-file-2457430034308497823.mp4)
+- [First shoot and first short edit](https://static.metricool.com/planner/202612/6397645-file-1307730640066374307.mp4)
+- [Knee Slider prototype testing](https://static.metricool.com/planner/202612/6397645-file-7220109277996690203.mp4)
 
 ## Development decisions
 
@@ -44,7 +50,7 @@ This repository documents that work. It contains selected project evidence and a
 
 Early sketches and paper templates led to 3D models and test parts. Before partnering with a metal manufacturer, I made the early metal components myself.
 
-<img src="assets/early-cad.png" alt="An early foot-slider CAD model from the project archive" width="420">
+[See the early drawings, paper template and CAD models (PDF)](https://static.metricool.com/planner/202612/6397645-file-18389002074559239779.pdf)
 
 ### Redesigning the Tail Slider
 
@@ -54,7 +60,7 @@ The early construction gave inconsistent results: some tests worked, while in ot
 
 Preparing for Motovesna involved material-delivery delays and late decisions on the stand and printed materials. I coordinated suppliers, design contributors and product preparation against a fixed opening date.
 
-![The actual Iskra Energy stand at Motovesna](assets/exhibition.jpg)
+![The actual Iskra Energy stand at Motovesna](https://static.metricool.com/planner/202612/6397645-file-13062508946067113301.jpeg)
 
 ## Website and operations
 
