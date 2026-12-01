@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iskra Energy — collection showcase example</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f4ef; color: #183033; font: 16px/1.6 system-ui, sans-serif; }
+  main { max-width: 1100px; margin: auto; padding: 48px 24px; }
+  h1 { max-width: 720px; font-size: clamp(30px, 5vw, 48px); line-height: 1.12; margin: 12px 0 22px; }
+  .intro { max-width: 760px; color: #4b6164; }
+  .eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 36px 0; }
+  .showcase { min-width: 0; padding: 22px; border: 1px solid #d4dcda; border-radius: 16px; background: white; }
+  .showcase h2 { font-size: 21px; margin: 0; }
+  .section-note, .stageLabel { font-size: 13px; color: #5c7073; }
+  .showcaseStage { position: relative; overflow: hidden; border-radius: 10px; background: #edf0ee; touch-action: pan-y; }
+  .showcaseStage > img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; transition: opacity .12s; }
+  .stageTitle { padding: 16px; background: #f5f7f5; }
+  .stageTitle h3 { margin: 0; font-size: 19px; }
+  .stageTitle p { margin: 5px 0 0; font-size: 13px; }
+  .stageLabel { padding: 0 16px 14px; background: #f5f7f5; }
+  .thumbs { display: flex; gap: 10px; overflow-x: auto; padding: 14px 2px 2px; }
+  .thumbBtn { flex: 1; min-width: 85px; padding: 8px; background: #f5f7f5; color: inherit; border: 2px solid transparent; border-radius: 9px; cursor: pointer; font: inherit; font-size: 12px; }
+  .thumbBtn img { width: 100%; max-height: 80px; aspect-ratio: 1; object-fit: contain; display: block; }
+  .thumbBtn.is-active { border-color: #27676b; background: #e9f2ef; }
+  .thumbBtn:focus-visible { outline: 3px solid #9e672b; outline-offset: 2px; }
+  a { color: #1c666a; }
+  footer { max-width: 800px; font-size: 14px; color: #4b6164; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } main { padding-top: 28px; } }
+  @media (prefers-reduced-motion: reduce) { .showcaseStage > img { transition: none; } }
+</style>
+<main>
+  <div class="eyebrow">Iskra Energy / front-end example</div>
+  <h1>One component. Two independent product galleries.</h1>
+  <p class="intro">An unchanged JavaScript component extracted from the Iskra Energy website, shown with a small standalone HTML/CSS demo. Select a thumbnail, use Enter or Space on a focused button, or swipe horizontally on a touch screen.</p>
+  <div class="grid">
+    <section class="showcase" data-showcase aria-labelledby="gallery-one">
+      <h2 id="gallery-one">Gallery one</h2>
+      <p class="section-note">Changing this gallery leaves gallery two unchanged.</p>
+      <div class="showcaseStage">
+        <img data-stage-img src="../../assets/models/foot-slider.png" alt="">
+        <div class="stageTitle"><h3 data-stage-title>Foot Slider</h3><p data-stage-sub>CAD body render</p></div>
+        <div class="stageLabel">CAD geometry / <span data-stage-accent>product archive</span></div>
+      </div>
+      <div class="thumbs" role="group" aria-label="Choose the product in gallery one">
+        <button class="thumbBtn is-active" data-main="../../assets/models/foot-slider.png" data-title="Foot Slider" data-sub="CAD body render" aria-label="Show Foot Slider"><img src="../../assets/models/foot-slider.png" alt="Foot Slider"><span>Foot Slider</span></button>
+        <button class="thumbBtn" data-main="../../assets/models/ring-slider.png" data-title="Ring Slider" data-sub="CAD body render" aria-label="Show Ring Slider"><img src="../../assets/models/ring-slider.png" alt="Ring Slider"><span>Ring Slider</span></button>
+        <button class="thumbBtn" data-main="../../assets/models/tail-slider.png" data-title="Tail Slider" data-sub="CAD body render" aria-label="Show Tail Slider"><img src="../../assets/models/tail-slider.png" alt="Tail Slider"><span>Tail Slider</span></button>
+      </div>
+    </section>
+    <section class="showcase" data-showcase aria-labelledby="gallery-two">
+      <h2 id="gallery-two">Gallery two</h2>
+      <p class="section-note">A separate instance of the same component.</p>
+      <div class="showcaseStage">
+        <img data-stage-img src="../../assets/models/tail-slider.png" alt="">
+        <div class="stageTitle"><h3 data-stage-title>Tail Slider</h3><p data-stage-sub>CAD body render</p></div>
+        <div class="stageLabel">CAD geometry / <span data-stage-accent>product archive</span></div>
+      </div>
+      <div class="thumbs" role="group" aria-label="Choose the product in gallery two">
+        <button class="thumbBtn" data-main="../../assets/models/foot-slider.png" data-title="Foot Slider" data-sub="CAD body render" aria-label="Show Foot Slider"><img src="../../assets/models/foot-slider.png" alt="Foot Slider"><span>Foot Slider</span></button>
+        <button class="thumbBtn" data-main="../../assets/models/ring-slider.png" data-title="Ring Slider" data-sub="CAD body render" aria-label="Show Ring Slider"><img src="../../assets/models/ring-slider.png" alt="Ring Slider"><span>Ring Slider</span></button>
+        <button class="thumbBtn is-active" data-main="../../assets/models/tail-slider.png" data-title="Tail Slider" data-sub="CAD body render" aria-label="Show Tail Slider"><img src="../../assets/models/tail-slider.png" alt="Tail Slider"><span>Tail Slider</span></button>
+      </div>
+    </section>
+  </div>
+  <footer>Images are neutral renders of selected product-body STL geometry. They show the design, without production drawings, dimensions or downloadable manufacturing models. This demo contains sample display data only and has no checkout, order or account functionality. <a href="README.md">Read the example notes</a>.</footer>
+</main>
+<script src="collection-showcase.js"></script>
+</html>
