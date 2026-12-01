@@ -1,2 +1,71 @@
-# iskra-energy
-Product-development case study: motorcycle accessories, prototypes, production and e-commerce. Three launched products; 1,000+ lifetime orders.
+# Iskra Energy
+
+**A product-development case study by [Sergei Ivanov](https://github.com/pupkapl-xxxx).**
+
+From handmade motorcycle-accessory prototypes to a three-product range, production coordination and an e-commerce website. The project has received **more than 1,000 orders over its lifetime**.
+
+[Visit the website](https://iskraenergy.ru/) · [LinkedIn](https://www.linkedin.com/in/sergei-ivanov-555b9144a/)
+
+## The starting point
+
+I saw a sparking motorcycle accessory online and wanted to develop my own version. I began while I was still at school, with a small budget, basic packaging and direct sales through Instagram. I spoke with teachers and manufacturers while working out how to make the idea practical.
+
+## My role
+
+As the founder, I made product decisions and coordinated manufacturers, designers and content contributors. I also did much of the practical work myself:
+
+- Developed sketches, 3D models and physical prototypes.
+- Made early metal parts by hand before working with a metal manufacturer.
+- Organised production, assembly, packaging and customer communication.
+- Designed the website's structure and visual direction, developed the front end and contributed to parts of the backend.
+- Coordinated creator collaborations and the first product shoot, including the script, hiring contributors and moving the crew between night-time city locations.
+- Prepared the project for the Motovesna motorcycle exhibition.
+
+This repository documents that work. It contains selected project evidence and a case study; the commercial website's source code is not included.
+
+## Product range
+
+| Product | Stage |
+| --- | --- |
+| Foot Slider | Launched |
+| Ring Slider | Launched |
+| Tail Slider | Launched |
+| Knee Slider | Prototype development and testing |
+
+### Finished products
+
+| Foot Slider in use | Ring Slider product card | Tail Slider product card |
+| --- | --- | --- |
+| ![Foot Slider used by a motorcycle rider](assets/foot-slider.jpg) | ![Finished Ring Slider product card](assets/ring-slider.png) | ![Finished Tail Slider product card](assets/tail-slider.png) |
+
+## Development decisions
+
+### From drawings to physical prototypes
+
+Early sketches and paper templates led to 3D models and test parts. Before partnering with a metal manufacturer, I made the early metal components myself.
+
+<img src="assets/early-cad.png" alt="An early foot-slider CAD model from the project archive" width="420">
+
+### Redesigning the Tail Slider
+
+The early construction gave inconsistent results: some tests worked, while in others the part broke or crumbled. I revisited the construction, mounting approach and hole positions, and worked through a revised version within a few days.
+
+### Coordinating an exhibition deadline
+
+Preparing for Motovesna involved material-delivery delays and late decisions on the stand and printed materials. I coordinated suppliers, design contributors and product preparation against a fixed opening date.
+
+![The actual Iskra Energy stand at Motovesna](assets/exhibition.jpg)
+
+## Website and operations
+
+The project moved from manual Instagram orders to a website with payment, delivery and promotional-code functionality. My contribution covered the site structure, visual design, front end and parts of the backend, alongside coordinating the wider product and fulfilment work.
+
+## Current development
+
+I'm continuing work on a knee slider, further product ideas and the clothing side of the brand alongside my degree. The knee slider is a prototype under test. This case study distinguishes those ongoing developments from the three launched products.
+
+## Contact
+
+[Sergei Ivanov](https://github.com/pupkapl-xxxx) · [LinkedIn](https://www.linkedin.com/in/sergei-ivanov-555b9144a/) · [Telegram](https://t.me/pupkapl)
+
+The images are selected from the Iskra Energy project archive. Existing creator attribution is retained where present. No open-source licence is granted for the brand, product designs or media in this repository.
