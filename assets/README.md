@@ -1,13 +1,10 @@
 # Project archive
 
-Selected images supporting the Iskra Energy case study.
+The main case study links to selected images and a PDF from the public Iskra Energy media archive.
 
-| File | What it shows |
-| --- | --- |
-| foot-slider.jpg | The launched Foot Slider in use. |
-| ring-slider.png | Finished Ring Slider product card. |
-| tail-slider.png | Finished Tail Slider product card. |
-| early-cad.png | An early foot-slider CAD model, presented as a flattened archive page. |
-| exhibition.jpg | The actual Iskra Energy stand at Motovesna. |
+- Foot Slider in use.
+- Finished Ring Slider and Tail Slider product cards.
+- Early drawings, a paper template and CAD models, presented in a PDF.
+- The actual Iskra Energy stand at Motovesna.
 
-Images come from the project archive. Existing in-frame attribution is retained where present. Brand, product-design and media rights remain with their respective holders.
+Existing in-frame attribution is retained where present. Brand, product-design and media rights remain with their respective holders.
