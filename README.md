@@ -21,7 +21,7 @@ As the founder, I made product decisions and coordinated manufacturers, designer
 - Coordinated creator collaborations and the first product shoot, including the script, hiring contributors and moving the crew between night-time city locations.
 - Prepared the project for the Motovesna motorcycle exhibition.
 
-This repository documents that work. It contains selected project evidence and a case study; the commercial website's source code is not included.
+This repository documents that work. It contains selected project evidence, a case study and a reviewed browser-side code sample. The full commercial website source remains private.
 
 ## Product range
 
@@ -43,6 +43,22 @@ This repository documents that work. It contains selected project evidence and a
 - [Early manual manufacturing](https://static.metricool.com/planner/202612/6397645-file-2457430034308497823.mp4)
 - [First shoot and first short edit](https://static.metricool.com/planner/202612/6397645-file-1307730640066374307.mp4)
 - [Knee Slider prototype testing](https://static.metricool.com/planner/202612/6397645-file-7220109277996690203.mp4)
+
+## Selected CAD body renders
+
+These images were rendered directly from selected product-body STL geometry in Blender. They show the design without publishing downloadable manufacturing files or dimensioned drawings. The neutral shading is illustrative; it does not specify a production material or surface finish.
+
+| Foot Slider body | Ring Slider body | Tail Slider body |
+| --- | --- | --- |
+| ![CAD render of the Foot Slider body](assets/models/foot-slider.png) | ![CAD render of the Ring Slider body](assets/models/ring-slider.png) | ![CAD render of the Tail Slider body](assets/models/tail-slider.png) |
+
+[Render provenance](assets/models/README.md)
+
+## Front-end code example
+
+The [collection showcase component](examples/collection-showcase/) is extracted unchanged from the Iskra Energy website. It implements independent thumbnail selection, keyboard activation and horizontal touch swipes, with no backend calls or access to account, payment or order data.
+
+A small standalone HTML/CSS demo is included so the interaction can be reviewed locally. The demo scaffolding was prepared for this portfolio; the JavaScript is the existing project module. [Run instructions and file provenance](examples/collection-showcase/README.md).
 
 ## Development decisions
 
@@ -74,4 +90,4 @@ I'm continuing work on a knee slider, further product ideas and the clothing sid
 
 [Sergei Ivanov](https://github.com/pupkapl-xxxx) · [LinkedIn](https://www.linkedin.com/in/sergei-ivanov-555b9144a/) · [Telegram](https://t.me/pupkapl)
 
-The images are selected from the Iskra Energy project archive. Existing creator attribution is retained where present. No open-source licence is granted for the brand, product designs or media in this repository.
+The images are selected from the Iskra Energy project archive. Existing creator attribution is retained where present. No open-source licence is granted for the code, brand, product designs or media in this repository.
